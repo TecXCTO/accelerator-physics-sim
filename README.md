@@ -6,7 +6,7 @@ A lightweight Python modeling suite for next-generation high-energy physics coll
 
 ## Quickstart
 ```bash
-git clone https://github.com<your-username>/accelerator-physics-sim.git
+git clone https://github.com/TecXCTO/accelerator-physics-sim.git
 cd accelerator-physics-sim
 pip install -r requirements.txt
 
