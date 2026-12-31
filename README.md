@@ -1,3 +1,7 @@
+[![CI Status](https://github.com)](https://github.com)
+[![Streamlit App](https://streamlit.io)](https://streamlit.app)
+[![Wiki Docs](https://shields.io)](https://github.com)
+
 # Accelerator Physics & L1 Trigger Simulation (`accelerator-physics-sim`)
 
 A lightweight Python modeling suite for next-generation high-energy physics collider engineering:
