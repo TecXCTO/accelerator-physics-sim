@@ -1,3 +1,26 @@
+# Accelerator Physics & L1 Trigger Simulation (`accelerator-physics-sim`)
+
+A lightweight Python modeling suite for next-generation high-energy physics collider engineering:
+1. **REBCO High-Temperature Superconducting (HTS) Quench Solver (`src/quench_solver.py`)**: Solves the coupled 1D adiabatic heat-balance and inductive current-decay ODEs to evaluate hotspot temperature evolution, MIITs limits, and CLIQ/dump-resistor protection thresholds.
+2. **FPGA-Style Fixed-Point L1 Track Finder (`src/l1_track_finder.py`)**: Simulates hardware-level 40 MHz track reconstruction using a quantized 2D Hough Transform road-finder followed by a Q6.12 fixed-point linearized Kalman Filter with BRAM-equivalent inverse-covariance lookup.
+
+## Quickstart
+```bash
+git clone https://github.com<your-username>/accelerator-physics-sim.git
+cd accelerator-physics-sim
+pip install -r requirements.txt
+
+# Run simulations
+python -m src.quench_solver
+python -m src.l1_track_finder
+
+# Run unit tests
+pytest -v
+```
+
+
+
+
 # accelerator-physics-sim
 This production-structured repository combines superconducting magnet quench modeling with an FPGA-style fixed-point L1 track-finder simulation.
 
