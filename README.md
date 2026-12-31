@@ -16,6 +16,8 @@ python -m src.l1_track_finder
 
 # Run unit tests
 pytest -v
+# Run 
+streamlit run app.py
 ```
 
 
