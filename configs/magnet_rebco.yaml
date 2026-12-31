@@ -1,0 +1,14 @@
+conductor:
+  name: "Cu-Stabilized REBCO Tape"
+  copper_fraction: 0.50
+  critical_temp_k: 92.0
+  delamination_limit_k: 250.0
+operation:
+  operating_temp_k: 20.0
+  engineering_current_density_a_mm2: 600.0
+  inductance_h: 0.085
+protection:
+  detection_delay_s: 0.025
+  dump_resistor_ohm: 0.65
+  cliq_enabled: true
+  
